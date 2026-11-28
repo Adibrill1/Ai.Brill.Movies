@@ -2587,5 +2587,17 @@
         "url": "https://nakdansimple.dicta.org.il"
       }
     ]
+  },
+  {
+    "id": "170",
+    "title": "פרומפט: החלפת רקדן בסרטון",
+    "creator": "Adi",
+    "added": "2026-11-28",
+    "tools": null,
+    "category": "חדש",
+    "description": "פרומפט של עדי לעריכת וידאו: החלפת הרקדן שבחזית בלבד לפי תמונת ייחוס, תוך שמירה על הכוריאוגרפיה, המצלמה והסביבה. הפרומפט המלא באנגלית: \"Replace only the foreground dancer in the source video. Match the face, hair and outfit to the reference image. If a separate outfit reference is provided, use it for the clothing. Follow the original choreography, facial expressions and timing. Keep the camera movement, framing, lighting, room and other people as filmed. Let the hair and clothing move naturally with the dancer.\" תרגום לעברית: \"החלף רק את הרקדן שבחזית בסרטון המקור. התאם את הפנים, השיער והלבוש לתמונת הייחוס. אם סופקה תמונת ייחוס נפרדת ללבוש, השתמש בה לבגדים. עקוב אחרי הכוריאוגרפיה, הבעות הפנים והתזמון של המקור. שמור על תנועת המצלמה, הפריימינג, התאורה, החדר ושאר האנשים כפי שצולמו. תן לשיער ולבגדים לזוז באופן טבעי עם הרקדן.\"",
+    "watchUrl": "https://adibrill1.github.io/Ai.Brill.Movies/",
+    "sourceUrl": "https://adibrill1.github.io/Ai.Brill.Movies/",
+    "durationSeconds": null
   }
 ]
