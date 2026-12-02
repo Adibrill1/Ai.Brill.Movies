@@ -2599,5 +2599,23 @@
     "watchUrl": "https://adibrill1.github.io/Ai.Brill.Movies/",
     "sourceUrl": "https://adibrill1.github.io/Ai.Brill.Movies/",
     "durationSeconds": null
+  },
+  {
+    "id": "171",
+    "title": "20 סקילים לעיצוב ממשקים",
+    "creator": "יהונתן ראשי",
+    "added": "2026-12-02",
+    "tools": null,
+    "category": "חדש",
+    "description": "עמוד של יהונתן ראשי עם 20 סקילים לעבודה על ממשקים ב-Claude Code וב-Codex. לכל סקיל יש הסבר קצר מתי לפתוח אותו ומה לבקש ממנו, ושורת התקנה או קישור להוראות ב-GitHub. הסקילים מסודרים לפי מצבים, למשל איפה ההרשמה נתקעת, ומכסים מחקר משתמשים, מיפוי מסלולים, פרוטוטייפים ודמואים. הקישור נשמר לעיון.",
+    "watchUrl": "https://jonathanrashi.xyz/he/skills",
+    "sourceUrl": "https://jonathanrashi.xyz/he/skills",
+    "durationSeconds": null,
+    "links": [
+      {
+        "label": "אתר",
+        "url": "https://jonathanrashi.xyz/he/skills"
+      }
+    ]
   }
 ]
