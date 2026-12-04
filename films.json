@@ -2640,5 +2640,28 @@
         "url": "https://github.com/arjun988/blender-skills"
       }
     ]
+  },
+  {
+    "id": "173",
+    "title": "Hallmark",
+    "creator": "Nutlope (Together AI)",
+    "added": "2026-12-04",
+    "tools": null,
+    "category": "Adi",
+    "description": "סקיל עיצוב ל־Claude Code, Codex, Cursor ו־OpenCode, שנועד למנוע מאתרים להיראות כאילו AI בנה אותם. הוא בוחר באקראי 3 ערכות עיצוב מתוך כ־50, שומר בכל פרויקט קובץ זיכרון (‎.hallmark/log.json‎) עם הבניות הקודמות כדי שאתרים עוקבים לא ייראו אותו דבר, ובודק את התוצאה בדפדפן אמיתי מול סימני העיצוב המכני הנפוצים. רישיון MIT: חינם וקוד פתוח, כולל לשימוש מסחרי. כ־66 אלף כוכבים בגיטהאב. רלוונטי לבניית האתרים שלך עם Claude Code. הקישור נשמר לעיון; לא בוצעה התקנה. נבדק 4.12.2026.",
+    "watchUrl": "https://github.com/Nutlope/hallmark",
+    "sourceUrl": "https://github.com/Nutlope/hallmark",
+    "poster": "https://opengraph.githubassets.com/1/Nutlope/hallmark",
+    "durationSeconds": null,
+    "links": [
+      {
+        "label": "אתר",
+        "url": "https://www.usehallmark.com"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Nutlope/hallmark"
+      }
+    ]
   }
 ]
