@@ -2617,5 +2617,28 @@
         "url": "https://jonathanrashi.xyz/he/skills"
       }
     ]
+  },
+  {
+    "id": "172",
+    "title": "blender-skills",
+    "creator": "94 סקילים ל־Blender עבור Claude Code",
+    "added": "2026-12-04",
+    "tools": null,
+    "category": "Adi",
+    "description": "ריפו קוד פתוח עם 94 סקילים ייעודיים ל־Blender, שמתחברים ל־Claude Code (וגם ל־Cursor, Kiro ו־Codex) דרך Blender MCP ושולטים ב־Blender ישירות: מידול, טקסטורות, ריגינג, ייצוא למנועי משחק, וכולל סקיל של אמן צמחייה. רישיון MIT: חינם לגמרי, גם לשימוש מסחרי, והתנאי היחיד הוא לשמור את הודעת זכויות היוצרים והרישיון כשמעתיקים קוד. כ־5,853 כוכבים בגיטהאב. יכול להתאים לצינור מודלי התלת־ממד של BrillAR. הקישור נשמר לעיון; לא בוצעה התקנה. נבדק 4.12.2026.",
+    "watchUrl": "https://github.com/arjun988/blender-skills",
+    "sourceUrl": "https://github.com/arjun988/blender-skills",
+    "poster": "https://opengraph.githubassets.com/1/arjun988/blender-skills",
+    "durationSeconds": null,
+    "links": [
+      {
+        "label": "אתר",
+        "url": "https://blender-skills.vercel.app"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/arjun988/blender-skills"
+      }
+    ]
   }
 ]
