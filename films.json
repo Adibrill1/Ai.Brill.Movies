@@ -2663,5 +2663,51 @@
         "url": "https://github.com/Nutlope/hallmark"
       }
     ]
+  },
+  {
+    "id": "174",
+    "title": "Visual QR Codes",
+    "creator": "Aleksandra (visualcodes.aleksandra.design), דרך ריל של Tim Wingert",
+    "added": "2026-12-05",
+    "tools": null,
+    "category": "Adi",
+    "description": "כלי אינטרנט שהופך תמונה לקוד QR אמנותי שאפשר לסרוק. מדביקים קישור, מעלים תמונה (PNG) ומכוונים: זום, מיקום, בהירות, ניגודיות, רוויה ושקיפות. יש גם סימון של ה\"נושא\" בתמונה (אליפסה או מלבן) עם שני מחוונים, כמה נקודות נשארות על הנושא וכמה על הרקע, ועוד \"הגנת סריקה\" שמחזקת את הקריאות. מורידים PNG בגדלים 1× עד 8×, בפורמט כרטיס או חותמת. נבדק באתר ב־5.12.2026: נטען, ובעמוד השאלות כתוב שהוא חינם, בלי חשבון, בלי סימן מים ובלי מנוי, שהתמונה נשארת בדפדפן ולא עולה לשרת, ושמותר להשתמש בקודים גם מסחרית (רק צריך זכויות על התמונה). הקישור נכתב בתוך הקוד, ולכן אי אפשר לשנות אותו אחרי ההדפסה. רלוונטי ל־QR הדקורטיבי של brillar.art. לא הרצתי יצירה בפועל ולא בדקתי סריקה, ולכן את איכות הסריקה צריך לבדוק עם שני טלפונים.",
+    "watchUrl": "https://visualcodes.aleksandra.design",
+    "sourceUrl": "https://www.instagram.com/reel/Dghskj8zm9G/",
+    "poster": "https://visualcodes.aleksandra.design/og-image.jpg?v=2",
+    "durationSeconds": null,
+    "links": [
+      {
+        "label": "אתר",
+        "url": "https://visualcodes.aleksandra.design"
+      },
+      {
+        "label": "ריל",
+        "url": "https://www.instagram.com/reel/Dghskj8zm9G/"
+      }
+    ]
+  },
+  {
+    "id": "175",
+    "title": "17 Posters (HF25 Poster Guide)",
+    "creator": "Andrew Zadonsky (@zadonsky00)",
+    "added": "2026-12-05",
+    "tools": null,
+    "category": "Adi",
+    "description": "מדריך PDF של 21 עמודים שקיבלת בהודעה פרטית, מפוסט בחסות Higgsfield. Claude מפעיל את After Effects, ו־Higgsfield MCP מספק חיתוכי דמות, מפות עומק, רקע נקי וטקסטורות. מתוך פוסטר ייחוס אחד לכל סגנון יוצאים 17 לוקים: Y2K scan, teen mag, kawaii rave, machine vision, face mapping, face scan, editorial, split render, color block, fluted glass, segmented blur, pixel glitch, riso print, sticker face, knockout type, thermal vision ו־halftone grid. צריך: תוכנית Higgsfield בתשלום (ה־MCP לא חינמי, הקרדיטים מתאפסים כל חודש ולא נצברים; Starter היה 19$ לחודש בעמוד המחירים ב־4.12.2026), After Effects 2025 ומעלה (Adobe, כ־22.99$ לחודש, ניסיון 7 ימים), Claude, סרטון שלך ופוסטר ייחוס אחד לכל לוק. ההתקנה: תוסף Higgsfield ל־AE (חינם), שני קונקטורים מותאמים ב־Claude (Higgsfield MCP ו־Higgsfield Bridge), ואז פרומפט בסיס אחד ופריסט קצר לכל לוק. פוסט בחסות. לא הותקן ולא נבדק. קובץ ה־PDF לא הועלה לכאן, כי היוצר משתף אותו בהודעה פרטית.",
+    "watchUrl": "https://www.instagram.com/reel/DggJSPYoRZb/",
+    "sourceUrl": "https://www.instagram.com/reel/DggJSPYoRZb/",
+    "poster": "https://static.higgsfield.ai/public/thumbnail/default.jpg",
+    "durationSeconds": null,
+    "links": [
+      {
+        "label": "ריל",
+        "url": "https://www.instagram.com/reel/DggJSPYoRZb/"
+      },
+      {
+        "label": "Higgsfield",
+        "url": "https://higgsfield.ai"
+      }
+    ]
   }
 ]
