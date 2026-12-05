@@ -2709,5 +2709,28 @@
         "url": "https://higgsfield.ai"
       }
     ]
+  },
+  {
+    "id": "176",
+    "title": "Book of Shapes",
+    "creator": "Nikolaj Sokolowski, דרך ריל של https.tipsss",
+    "added": "2026-12-05",
+    "tools": null,
+    "category": "Adi",
+    "description": "אתר של תבניות SVG גנרטיביות ומינימליות לעיצוב גרפי: רשתות, צורות רדיאליות, זרימה, רעש, איזומטרי, עיוות, צורות אורגניות ופיזיקה (כ־139 תבניות, למשל Phyllotaxis Bloom, Polar Mesh ו־Ripple Grid). אפשר להתאים אישית ולייצא SVG לפתיחה באילוסטרייטור, פוטושופ או פיגמה. הריל רק מדגים את האתר. מגיב אחד בריל כתב שהכול בתשלום, ולא בדקתי תמחור או רישיון. נבדק 5.12.2026: האתר נטען, לא הרצתי ייצוא.",
+    "watchUrl": "https://bookofshapes.com/",
+    "sourceUrl": "https://www.instagram.com/reel/Dggx0kxIbH_/",
+    "poster": "https://bookofshapes.com/previews/phyllotaxis-bloom.svg",
+    "durationSeconds": null,
+    "links": [
+      {
+        "label": "אתר",
+        "url": "https://bookofshapes.com/"
+      },
+      {
+        "label": "ריל",
+        "url": "https://www.instagram.com/reel/Dggx0kxIbH_/"
+      }
+    ]
   }
 ]
