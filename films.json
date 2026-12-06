@@ -2709,5 +2709,63 @@
         "url": "https://higgsfield.ai"
       }
     ]
+  },
+  {
+    "id": "177",
+    "title": "The Last Boring Slide",
+    "creator": "Nikita (@fluxxrider)",
+    "added": "2026-12-06",
+    "tools": "Claude Opus 5.6",
+    "category": "Adi",
+    "description": "מצגת שהמודל בנה ועורך בעצמו: Claude Opus 5.6 ברמת xhigh קיבל פרומפט אחד בלבד, בלי שום כיוון יצירתי נוסף. לפי הפוסט של היוצר, העלות הייתה כ־90$ במונחי API והמצגת צרכה 2–3% מהשימוש השבועי שלו. פורסם ב־X ב־25.11.2026. הפרומפט המקורי (אנגלית): \"make a presentation on the future of AI and basically the intelligence explosion. You can go full no anchor bias, like things are going to get crazy because they are. I want this presentation to be the most elaborately, insanely amazing presentation you've ever seen, with all sorts of graphics, transitions, whatever you want. I believe you can make it amazing because you have taste and you have the ability. Good luck, Claude.\" תרגום לעברית: \"צור מצגת על עתיד ה-AI ובעיקר על פיצוץ האינטליגנציה. אפשר ללכת עד הסוף בלי הטיית עוגן, כאילו הדברים הולכים להשתגע כי הם באמת הולכים. אני רוצה שהמצגת תהיה המורכבת והמדהימה ביותר שראית, עם כל מיני גרפיקות, מעברים, מה שתרצה. אני מאמין שאתה יכול להפוך אותה למדהימה כי יש לך טעם ויכולת. בהצלחה, Claude.\" הערה: את ה־artifact ב־claude.ai לא הצלחתי לפתוח בלי התחברות, ולכן לא נבדק תוכן המצגת עצמה. פוסט ה־X לא נפתח לקריאה אוטומטית, והפרטים עליו (המודל, העלות, השימוש השבועי) מגיעים מהמידע ששלחת. סרטון מאחורי הקלעים ביוטיוב נבדק רק ברמת הכותרת.",
+    "watchUrl": "https://x.com/fluxxrider/status/2125622238481371372",
+    "sourceUrl": "https://x.com/fluxxrider/status/2125622238481371372",
+    "poster": "https://img.youtube.com/vi/ivzqjfV1vNs/hqdefault.jpg",
+    "durationSeconds": null,
+    "links": [
+      {
+        "label": "פוסט ב־X",
+        "url": "https://x.com/fluxxrider/status/2125622238481371372"
+      },
+      {
+        "label": "Artifact (דורש התחברות ל־Claude)",
+        "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah"
+      },
+      {
+        "label": "מאחורי הקלעים (YouTube)",
+        "url": "https://youtu.be/ivzqjfV1vNs"
+      }
+    ]
+  },
+  {
+    "id": "178",
+    "title": "NVIDIA USDCraft v2",
+    "creator": "NVIDIA Research (דרך פוסט של @Botan_cr)",
+    "added": "2026-12-06",
+    "tools": null,
+    "category": "Adi",
+    "description": "מסגרת קוד פתוח של NVIDIA Research (הקוד ברישיון Apache-2.0) שבה סוכן קוד מבוסס AI כותב את הנכס התלת־ממדי כתוכנית פייתון, בודק אותו ברנדרים, בגיאומטריה ובבדיקות פיזיקה, ומייצא URDF, USD ו־USDZ. הקלט יכול להיות טקסט, תמונה, או מש יחד עם תמונה. גרסה 2 מוסיפה בד, גופים רכים, בובות פלאש, כבלים ונוזלים. המטרה: אובייקטים מוכנים לסימולציה ללימוד רובוטים (Isaac Sim). רץ על macOS ולינוקס, פייתון 3.12 עם uv, ודורש מפתח API של מודל שפה; לפי ה־README בערך 0.30$ ושתי דקות לנכס. שימו לב: הפוסט ב־X מפשט. זה לא מודל נוירוני שהופך טקסט ישר למש, אלא סוכן שכותב קוד שמייצר את הנכס. לא נבדק: האם צריך GPU עבור הפיזיקה, והאם יש ייצוא GLB (לא מופיע ברשימה). הפוסט ב־X לא נפתח לקריאה אוטומטית. לא הותקן ולא הורץ.",
+    "watchUrl": "https://github.com/NVlabs/USDCraft",
+    "sourceUrl": "https://x.com/Botan_cr/status/2129161914177720350",
+    "poster": "https://opengraph.githubassets.com/1/NVlabs/USDCraft",
+    "durationSeconds": null,
+    "links": [
+      {
+        "label": "פוסט ב־X",
+        "url": "https://x.com/Botan_cr/status/2129161914177720350"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/NVlabs/USDCraft"
+      },
+      {
+        "label": "אתר v2",
+        "url": "https://nvlabs.github.io/USDCraft/v2"
+      },
+      {
+        "label": "מאמר (arXiv)",
+        "url": "https://arxiv.org/abs/2612.03411"
+      }
+    ]
   }
 ]
