@@ -2838,5 +2838,40 @@
         "url": "https://github.com/Nutlope/hallmark"
       }
     ]
+  },
+  {
+    "id": "180",
+    "title": "NeDO: פותר פיזיקה נוירוני לסימולציית בד",
+    "creator": "Jingyu Zhou, Chenyang Zhou, Junjie Cao, Miles Macklin, Anka He Chen (אוניברסיטת דליאן לטכנולוגיה ו־NVIDIA); נמצא דרך רילס של badxstudio",
+    "added": "2026-12-06",
+    "tools": null,
+    "category": "Adi",
+    "description": "Neural Deformable Optimizer: פותר פיזיקה נוירוני זעיר (כ־110 אלף פרמטרים) לסימולציית בד, גופים רכים ושבירה, של NVIDIA ואוניברסיטת דליאן לטכנולוגיה. לפי המחברים הוא מהיר בערך פי 100 מ־VBD (טענת המחברים, לא נבדקה בנפרד). אומן ללא פיקוח על 15 בגדים ו־56 תנועות אדם, ומכליל לתלבושות רב־שכבתיות וזרועות רובוט בלי אימון מחדש. הקוד ברישיון Apache-2.0, ויש דמו WebGPU. איך הגעתי אליו: הרילס של badxstudio (\"They solved Cloth Sim in 3D\") לא מציין שום כלי. הקישור ל־NeDO הוא הסקה לפי תזמון ותוכן, לא אישור. קשור בנושא (פיזיקה של NVIDIA) לכרטיס NVIDIA USDCraft v2 (178), אבל זה פרויקט אחר. לא הותקן ולא הורץ.",
+    "watchUrl": "https://zhoujingyu.com/nedo/",
+    "sourceUrl": "https://www.instagram.com/reel/Dgm6Ts2I9Va/",
+    "poster": "https://zhoujingyu.com/_astro/teaser.Crl0aK6m_Z2npFLh.jpeg",
+    "durationSeconds": null,
+    "links": [
+      {
+        "label": "רילס של badxstudio",
+        "url": "https://www.instagram.com/reel/Dgm6Ts2I9Va/"
+      },
+      {
+        "label": "אתר הפרויקט",
+        "url": "https://zhoujingyu.com/nedo/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/zhojyu/nedo"
+      },
+      {
+        "label": "מאמר (PDF)",
+        "url": "https://zhoujingyu.com/nedo.pdf"
+      },
+      {
+        "label": "כתבה",
+        "url": "https://cwyz.com/news/nvidia-dut-nedo-110k-neural-physics-solver-en"
+      }
+    ]
   }
 ]
