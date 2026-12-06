@@ -2767,5 +2767,76 @@
         "url": "https://arxiv.org/abs/2612.03411"
       }
     ]
+  },
+  {
+    "id": "179",
+    "title": "13 ריפואים לאנימציה ווידאו עם Claude Code",
+    "creator": "Florence (@flxrnc)",
+    "added": "2026-12-06",
+    "tools": null,
+    "category": "Adi",
+    "description": "רשימת 13 ריפואים ב־GitHub ליצירת אנימציה ווידאו עם Claude Code, מתוך פוסט של Florence (@flxrnc) מ־5.12.2026. לכל ריפו יש קישור למטה. HyperFrames: עורך וידאו בקוד פתוח של HeyGen: כותבים HTML ומרנדרים MP4 עם Claude Code (יש לו כבר כרטיס נפרד במחברת). Remotion: יצירת וידאו בקוד עם React. three.js: ספריית תלת־ממד ל־JavaScript, הבסיס לסצנות וידאו בדפדפן. Blender MCP: חיבור של Claude ל־Blender דרך MCP (הריפו נקרא קודם blender-mcp; הכתובת הישנה מפנה לחדשה). OpenScreen: הקלטת מסך והפקת דמו, חינם וללא סימן מים. AniDoodle: אנימציה ואמנות שנכתבות כקוד: לולאות, סרטוני השקה וסרטים עם סגנונות רבים. Unslop: סקיל ל־Claude שהופך ממשק שנראה כמו שנוצר ב־AI לעיצוב מוקפד. Real-ESRGAN: הגדלה ושיפור איכות של תמונות ווידאו. Open Design: סביבת עבודה שיתופית לעיצוב עם סוכני AI: אנימציה, אתרים, מצגות ווידאו. ffmpeg-skill: 41 כלי FFmpeg לעריכת וידאו מקומית עם Claude Code: חיתוך, כתוביות, ייצוא. Impeccable: אוצר מילים לעיצוב עבור סוכן הקוד, עם בדיקות ביקורת נגד מראה גנרי של AI. taste-skill: סקילים שנותנים לסוכן קוד טעם: ניהול אמנותי, תמונות ייחוס ובדיקה בדפדפן. Hallmark: סקיל עיצוב נגד מראה של AI (יש לו כבר כרטיס נפרד במחברת). נבדק 6.12.2026: כל הקישורים נפתחים. לא הותקן ולא הורץ.",
+    "watchUrl": "https://x.com/flxrnc/status/2129319997876961320",
+    "sourceUrl": "https://x.com/flxrnc/status/2129319997876961320",
+    "poster": "https://opengraph.githubassets.com/1/heygen-com/hyperframes",
+    "durationSeconds": null,
+    "links": [
+      {
+        "label": "פוסט ב־X",
+        "url": "https://x.com/flxrnc/status/2129319997876961320"
+      },
+      {
+        "label": "HyperFrames",
+        "url": "https://github.com/heygen-com/hyperframes"
+      },
+      {
+        "label": "Remotion",
+        "url": "https://github.com/remotion-dev/remotion"
+      },
+      {
+        "label": "three.js",
+        "url": "https://github.com/mrdoob/three.js"
+      },
+      {
+        "label": "Blender MCP",
+        "url": "https://github.com/ahujasid/mcp-for-blender"
+      },
+      {
+        "label": "OpenScreen",
+        "url": "https://github.com/getopenscreen/openscreen"
+      },
+      {
+        "label": "AniDoodle",
+        "url": "https://github.com/alexgreensh/anidoodle"
+      },
+      {
+        "label": "Unslop",
+        "url": "https://github.com/heydamir/unslop"
+      },
+      {
+        "label": "Real-ESRGAN",
+        "url": "https://github.com/xinntao/Real-ESRGAN"
+      },
+      {
+        "label": "Open Design",
+        "url": "https://github.com/nexu-io/open-design"
+      },
+      {
+        "label": "ffmpeg-skill",
+        "url": "https://github.com/kajisho5/ffmpeg-skill"
+      },
+      {
+        "label": "Impeccable",
+        "url": "https://github.com/pbakaus/impeccable"
+      },
+      {
+        "label": "taste-skill",
+        "url": "https://github.com/Leonxlnx/taste-skill"
+      },
+      {
+        "label": "Hallmark",
+        "url": "https://github.com/Nutlope/hallmark"
+      }
+    ]
   }
 ]
