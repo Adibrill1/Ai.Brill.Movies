@@ -2873,5 +2873,24 @@
         "url": "https://cwyz.com/news/nvidia-dut-nedo-110k-neural-physics-solver-en"
       }
     ]
+  },
+  {
+    "id": "181",
+    "title": "wacrawl",
+    "creator": "ארכיון מקומי של WhatsApp ל־Mac (openclaw)",
+    "added": "2026-12-08",
+    "tools": null,
+    "category": "איך",
+    "description": "כלי שורת פקודה בקוד פתוח (MIT) שמארכב את מסדי הנתונים של WhatsApp Desktop ב־Mac לתוך SQLite מקומי, עם חיפוש וייצוא. עובד מקומית וקורא בלבד: לא שולח הודעות, לא משנה כלום ב־WhatsApp, ואין טלמטריה. דורש Mac עם WhatsApp Desktop מותקן. גרסה 0.x, מוקדם. התקנה: brew install openclaw/tap/wacrawl. נבדק 8.12.2026; לא הותקן ולא הורץ. הקישור נשמר לעיון.",
+    "watchUrl": "https://github.com/openclaw/wacrawl",
+    "sourceUrl": "https://github.com/openclaw/wacrawl",
+    "poster": "https://opengraph.githubassets.com/1/openclaw/wacrawl",
+    "durationSeconds": null,
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/openclaw/wacrawl"
+      }
+    ]
   }
 ]
