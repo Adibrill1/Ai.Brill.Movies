@@ -2892,5 +2892,33 @@
         "url": "https://github.com/openclaw/wacrawl"
       }
     ]
-  }
+  },
+    {
+          "id": "182",
+          "title": "קוביות באוויר: Nano Banana 3 ומפות עומק",
+          "creator": "לא צוין",
+          "added": "2026-12-10",
+          "tools": null,
+          "category": "איך",
+          "description": "קליפ של 4 שניות: שתי קוביות אדומות באוויר מעל רצפת מגרש כדורסל, עם כדור מטושטש ברקע. שתי מפות העומק המצורפות מייצגות את המרחק מהמצלמה בכל פיקסל. במפה בגוני אפור, בהיר מציין קרוב וכהה מציין רחוק; במפה הצבעונית, אדום מציין קרוב וכחול מציין רחוק. בכיתוב לקליפ צוינו Nano Banana 3, Python ומפתח Google API. לפי התיעוד של Google, Nano Banana 3 (gemini-nano-banana-3) הוא מודל ליצירה ולעריכה של תמונות; הוא תומך גם בהפקת מפות עומק דרך Gemini API, עם דוגמאות ב־Python. הכיתוב לא מפרט איך נוצרו הקליפ ושתי המפות או באיזה שלב שימש כל כלי.",
+          "watchUrl": "https://adibrill1.github.io/Ai.Brill.Movies/assets/1-182-dice.mp4",
+          "sourceUrl": "https://ai.google.dev/gemini-api/docs/image-generation?hl=en",
+          "poster": "https://adibrill1.github.io/Ai.Brill.Movies/assets/4-182-dice-poster.jpg",
+          "durationSeconds": 4,
+          "durationSource": "https://adibrill1.github.io/Ai.Brill.Movies/assets/1-182-dice.mp4",
+          "links": [
+                  {
+                            "label": "מפת עומק בגוני אפור",
+                            "url": "https://adibrill1.github.io/Ai.Brill.Movies/assets/2-182-dice-depth-grayscale.jpg"
+                  },
+                  {
+                            "label": "מפת עומק צבעונית",
+                            "url": "https://adibrill1.github.io/Ai.Brill.Movies/assets/3-182-dice-depth-color.jpg"
+                  },
+                  {
+                            "label": "אימות עם מפתח Gemini API",
+                            "url": "https://ai.google.dev/gemini-api/docs/api-key"
+                  }
+          ]
+    }
 ]
