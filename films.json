@@ -3046,5 +3046,37 @@
         "url": "https://claude.com/product/claude-code"
       }
     ]
+  },
+  {
+    "id": "186",
+    "title": "ACE Music V1 Flash",
+    "creator": "ACE-Music / TimeDomain",
+    "added": "2026-12-12",
+    "tools": null,
+    "category": "Adi",
+    "description": "מודל להורדה שיוצר מוזיקה מקומית מתיאור וממילים לבחירה: עד 10 דקות בסטריאו 48 קה״ץ, עם שירה או בלי. במצב סטרימינג אפשר לשמוע את ההתחלה בזמן שההמשך נוצר. משנים מלודיה, אקורדים או מבנה בתיווי ABC ומייצרים מחדש. החומרה: 8GB מתייחסים לזיכרון בכרטיס גרפי נפרד במצב staged, לא ל־Mac עם 8GB. במחשבי Apple silicon ההרצה היא דרך MLX. רישיון המשקלים מאפשר שימוש מסחרי בכפוף לתנאיו ואינו דורש קרדיט על קטע שהופק. מעל 500 אלף דולר בהכנסה שנתית ברוטו, לרבות גופים קשורים, נדרש רישיון נפרד להמשך השימוש. הרישיון אינו מחליף אישור לזכויות צד שלישי, למשל בקאבר.",
+    "watchUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+    "sourceUrl": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+    "poster": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ACE-Music/ACE-Music-V1-Flash.png",
+    "durationSeconds": null,
+    "durationSource": null,
+    "links": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+      },
+      {
+        "label": "דרישות והתקנה",
+        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash/blob/main/docs/INSTALL.md"
+      },
+      {
+        "label": "רישיון המשקלים",
+        "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/raw/main/LICENSE"
+      }
+    ]
   }
 ]
