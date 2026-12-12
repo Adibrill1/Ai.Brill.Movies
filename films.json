@@ -2934,5 +2934,69 @@
     "poster": "https://adibrill1.github.io/Ai.Brill.Movies/assets/1-183-shaper.png",
     "durationSeconds": null,
     "durationSource": null
+  },
+  {
+    "id": "184",
+    "title": "תשע מסגרות עיצוב כסקילים לקלוד",
+    "creator": "Wondel.ai, ספריית Design & UX חינמית (MIT)",
+    "added": "2026-12-12",
+    "tools": null,
+    "category": "Adi",
+    "description": "ספרייה חינמית ברישיון MIT שאורזת תשע מסגרות עיצוב מובילות כסקילים לקלוד, בארבע קטגוריות: עיצוב ויזואלי (Refactoring UI, On Web Typography), שמישות (Don't Make Me Think, The Design of Everyday Things, ההנחיות של Apple), בליטה (Microinteractions, ו-Top Design עם טכניקות מסוכנויות עיצוב מובילות), ומה לשפר (Lean UX, Steve Jobs Design Review). כל תשעת הקישורים מופיעים למטה לפי הקטגוריות, והתמלול המלא של הריל באנגלית נמצא בקישור \"תמלול הריל המלא\". נבדק 12.12.2026: כל הקישורים חיים.",
+    "watchUrl": "https://skills.wondel.ai/skills/design/",
+    "sourceUrl": "https://www.instagram.com/reel/DgkIvqQtZFd/",
+    "poster": "https://adibrill1.github.io/Ai.Brill.Movies/assets/1-184-wondel-design-skills.png",
+    "durationSeconds": null,
+    "durationSource": null,
+    "links": [
+      {
+        "label": "Refactoring UI - עיצוב ויזואלי",
+        "url": "https://skills.wondel.ai/skills/refactoring-ui/"
+      },
+      {
+        "label": "Web Typography (On Web Typography) - עיצוב ויזואלי",
+        "url": "https://skills.wondel.ai/skills/web-typography/"
+      },
+      {
+        "label": "UX Heuristics (Don't Make Me Think) - שמישות",
+        "url": "https://skills.wondel.ai/skills/ux-heuristics/"
+      },
+      {
+        "label": "The Design of Everyday Things - שמישות",
+        "url": "https://skills.wondel.ai/skills/design-everyday-things/"
+      },
+      {
+        "label": "iOS HIG Design (ההנחיות של Apple) - שמישות",
+        "url": "https://skills.wondel.ai/skills/ios-hig-design/"
+      },
+      {
+        "label": "Microinteractions - בליטה",
+        "url": "https://skills.wondel.ai/skills/microinteractions/"
+      },
+      {
+        "label": "Top Design - בליטה",
+        "url": "https://skills.wondel.ai/skills/top-design/"
+      },
+      {
+        "label": "Lean UX - מה לשפר",
+        "url": "https://skills.wondel.ai/skills/lean-ux/"
+      },
+      {
+        "label": "Steve Jobs Design Review - מה לשפר",
+        "url": "https://skills.wondel.ai/skills/steve-jobs-design-review/"
+      },
+      {
+        "label": "הספרייה המלאה ב-wondel.ai",
+        "url": "https://skills.wondel.ai/skills/design/"
+      },
+      {
+        "label": "ריפו GitHub (MIT)",
+        "url": "https://github.com/wondelai/skills"
+      },
+      {
+        "label": "תמלול הריל המלא (אנגלית)",
+        "url": "https://adibrill1.github.io/Ai.Brill.Movies/extras/wondel-design-skills-reel.html"
+      }
+    ]
   }
 ]
