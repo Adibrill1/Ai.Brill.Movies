@@ -2920,5 +2920,19 @@
                             "url": "https://ai.google.dev/gemini-api/docs/api-key"
                   }
           ]
-    }
+    },
+  {
+    "id": "183",
+    "title": "Shaper (Grid Shaper)",
+    "creator": "UI8 (Dash, @creativedash)",
+    "added": "2026-12-12",
+    "tools": null,
+    "category": "Adi",
+    "description": "כלי דפדפן חינמי של UI8: מציירים צורות על גריד, ממזגים אותן ב־2D או מעמידים אותן ב־3D, ומייצאים PNG, ‏SVG או GLB (מתאים לבלנדר ולכלי תלת־ממד אחרים). אפשר גם לכתוב מילה על הגריד, להשתמש בצורות מוכנות, לצייר בסימטריה ולהקליט לופ. עובד בלי הרשמה. שם העמוד הוא Fragment והכלי מוצג כ־Grid Shaper, חלק מ־Forge של UI8; שוחרר בנובמבר 2026 על ידי Dash (@creativedash). נבדק בדפדפן 12.12.2026: נפתח ועובד.",
+    "watchUrl": "https://shaper.ui8.dev/",
+    "sourceUrl": "https://on.design/community/c0109d15-a427-4a48-8284-0425430168fa",
+    "poster": "https://adibrill1.github.io/Ai.Brill.Movies/assets/1-183-shaper.png",
+    "durationSeconds": null,
+    "durationSource": null
+  }
 ]
