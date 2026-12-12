@@ -2998,5 +2998,53 @@
         "url": "https://adibrill1.github.io/Ai.Brill.Movies/extras/wondel-design-skills-reel.html"
       }
     ]
+  },
+  {
+    "id": "185",
+    "title": "The AI Motion Design Starter Kit",
+    "creator": "Joanna Stoffregen, AI Builder Space",
+    "added": "2026-12-12",
+    "tools": null,
+    "category": "איך",
+    "description": "מדריך PDF בן ארבעה עמודים (באנגלית) ליצירת מושן גרפיקס מקורית עם קלוד: שישה סקילים ב־GitHub ל־Claude Code לפי חמישה שימושים - סרטוני השקה (Copy Style), סרטוני הסבר (BB Video, Bang Motion), פרסומות (Lemo-Opuscar), אתרים אינטראקטיביים (anidoodle) ושפה ויזואלית משלך (Animation Styles). עמוד התהליך מציע ארבעה שלבים: למצוא אנימציית ייחוס שאוהבים, להתקין סקיל אחד, לתת לקלוד את הייחוס יחד עם החומרים שלך (צילומי מסך, לוגו, צבעים, פונטים), ואז לצפות, ללטש ולייצא. בנוסף יש פרומפט ראשי מוכן להעתקה שמבקש מקלוד לתכנן סטוריבורד, לבנות תצוגה מקדימה קצרה ואז ללטש ולייצא, חמש תדריכים מהירים, ועמוד קישורים עם ששת הריפויים, תשע גלריות השראה וספריות הקוד (Remotion, Motion Canvas, anime.js, Manim, Blender ועוד). המדריך עצמו מזכיר שגישה ל־AI ורינדור עלולים לדרוש תשלום, וממליץ לבדוק קוד של צד שלישי לפני הרצה. נבדק 12.12.2026: קישור ה־PDF נפתח בלי התחברות.",
+    "watchUrl": "https://drive.google.com/file/d/1L1BGLV6k0bZML7BLZ5gi0EfVdC82SMtX/view",
+    "sourceUrl": "https://aibuilderspace.substack.com",
+    "poster": "https://adibrill1.github.io/Ai.Brill.Movies/assets/1-185-motion-starter-kit.png",
+    "durationSeconds": null,
+    "durationSource": null,
+    "links": [
+      {
+        "label": "Copy Style - סרטוני השקה",
+        "url": "https://github.com/jasonc00person/claude-copy-style"
+      },
+      {
+        "label": "BB Video - סרטוני הסבר",
+        "url": "https://github.com/BubbleBrainBB/BB-Video"
+      },
+      {
+        "label": "Bang Motion - סרטוני הסבר",
+        "url": "https://github.com/bangtutorial/bang-motion"
+      },
+      {
+        "label": "Lemo-Opuscar - פרסומות",
+        "url": "https://github.com/lemomo-ai/lemo-opuscar"
+      },
+      {
+        "label": "anidoodle - אתרים אינטראקטיביים",
+        "url": "https://github.com/alexgreensh/anidoodle"
+      },
+      {
+        "label": "Animation Styles - שפה ויזואלית",
+        "url": "https://github.com/deenukhan/animation-styles"
+      },
+      {
+        "label": "הניוזלטר AI Builder Space",
+        "url": "https://aibuilderspace.substack.com"
+      },
+      {
+        "label": "Claude Code",
+        "url": "https://claude.com/product/claude-code"
+      }
+    ]
   }
 ]
