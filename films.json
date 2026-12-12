@@ -3078,5 +3078,29 @@
         "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/raw/main/LICENSE"
       }
     ]
+  },
+  {
+    "id": "187",
+    "title": "PYNK: Claude Creative Skill Library",
+    "creator": "Mr. Pynk",
+    "added": "2026-12-12",
+    "tools": "Claude Code",
+    "category": "Adi",
+    "description": "ספרייה פתוחה לעיון של תשעה סקילים ל־Claude Code, בין היתר לאנימציית נייר, סרטוני הסבר, פרסומות וצילומי מוצר. ברוב המסלולים קלוד כותב פרומפטים, ואת מריצה אותם במחוללי התמונות והווידאו שלך. וריאנט הרינדור האוטומטי של Paper-Cut צורך קרדיטים ב־Higgsfield לפי סקירת BASE. זו הספרייה הפומבית ב־Notion, לא הסקיל שהיוצר מציע לשלוח בהודעה פרטית מהריל. העמוד ורשימת הסקילים נבדקו; החבילות לא הותקנו ולא הורצו.",
+    "watchUrl": "https://app.notion.com/p/Claude-Creative-Skill-Library-3e7b5f1fde2d81018115f68a4e86aa40",
+    "sourceUrl": "https://app.notion.com/p/Claude-Creative-Skill-Library-3e7b5f1fde2d81018115f68a4e86aa40",
+    "poster": "https://app.notion.com/image/attachment%3A5dea7bb1-11d9-4ea7-95e0-4495aa7a054d%3ANotion_Banner.png?table=block&id=3e7b5f1f-de2d-8101-8115-f68a4e86aa40&spaceId=95971741-c917-4c88-97d9-ba00667ef05e&width=2000&userId=&cache=v2&imgBuildSrc=requestProxiedImageUrl",
+    "durationSeconds": null,
+    "durationSource": null,
+    "links": [
+      {
+        "label": "ספריית הסקילים ב־Notion",
+        "url": "https://app.notion.com/p/Claude-Creative-Skill-Library-3e7b5f1fde2d81018115f68a4e86aa40"
+      },
+      {
+        "label": "סקירה עצמאית: דרישות ועלויות",
+        "url": "https://base.akulich.dev/en/catalogs/pynk-creative-skill-library/"
+      }
+    ]
   }
 ]
