@@ -3102,5 +3102,40 @@
         "url": "https://base.akulich.dev/en/catalogs/pynk-creative-skill-library/"
       }
     ]
+  },
+  {
+    "id": "188",
+    "title": "5 כלים לאנימציה עם AI",
+    "creator": "מתוך המדריך של רועי שביט",
+    "added": "2026-12-12",
+    "tools": "GSAP · Three.js · HyperFrames",
+    "category": "איך",
+    "description": "חמישה קישורים ליצירת אנימציה בקוד: מתחילים מהשראה ב־Opuscar או ב־Awesome Opus Videos, בונים תנועה ב־GSAP או סצנה תלת־ממדית ב־Three.js, ומייצאים ל־MP4 עם HyperFrames.",
+    "watchUrl": "https://gsap.com/",
+    "sourceUrl": "https://gsap.com/",
+    "poster": "https://gsap.com/GSAP-share-image.png",
+    "durationSeconds": null,
+    "links": [
+      {
+        "label": "GSAP: תנועה מדויקת ותזמון",
+        "url": "https://gsap.com/"
+      },
+      {
+        "label": "Three.js: תלת־ממד בדפדפן",
+        "url": "https://threejs.org/"
+      },
+      {
+        "label": "HyperFrames: ייצוא אנימציית HTML לווידאו",
+        "url": "https://github.com/heygen-com/hyperframes"
+      },
+      {
+        "label": "Opuscar: גלריית סגנונות לסרטים בקוד",
+        "url": "https://lemomo-ai.github.io/lemo-opuscar/"
+      },
+      {
+        "label": "Awesome Opus Videos: דוגמאות ופרומפטים",
+        "url": "https://github.com/yihui-dev/awesome-opus5-5-videos"
+      }
+    ]
   }
 ]
