@@ -3000,6 +3000,49 @@
     ]
   },
   {
+    "id": "190",
+    "title": "5 כלים לתלת־ממד עם Claude",
+    "creator": "מתוך ריל של tiarnan.ai",
+    "added": "2026-12-16",
+    "tools": "Blender MCP · Hunyuan 3D · UniRig · MapAnything · Poly Haven",
+    "category": "איך",
+    "description": "חמישה כלים לתלת־ממד מהריל של tiarnan.ai. MapAnything של Meta ו־CMU משחזר גאומטריה בקנה מידה מטרי מתמונות של אותה סצנה. אפשר לעבוד עם תמונות בלבד, או להוסיף כיול, מיקום וכיוון מצלמה ונתוני עומק אם הם זמינים. הקוד Apache 2.0; למשקולות יש גרסאות ברישיון Apache 2.0 וברישיון לא מסחרי (CC BY-NC 4.0). Blender MCP מחבר את Claude ל־Blender כדי ליצור ולערוך סצנות. התוסף הקהילתי של ahujasid הוא התאמה סבירה כי הוא כולל חיבורים ל־Poly Haven ול־Hunyuan3D, אבל הגרסה המדויקת בריל לא אומתה. התוסף ברישיון GPLv3; חיבור Hunyuan3D דרך Tencent Cloud דורש חשבון ומפתחות API וכרוך בתשלום. Hunyuan3D של Tencent יוצר מודל מתמונה. הגרסה המקושרת, 2.1, מוסיפה טקסטורות PBR; לפי התיעוד, הצורה והטקסטורות יחד דורשות 29GB של זיכרון גרפי. רישיון 2.1 אינו חל באיחוד האירופי, בבריטניה או בדרום קוריאה. UniRig מוסיף שלד וקובע אילו חלקים במודל זזים עם כל עצם. הוא לא מייצר אנימציה; הקוד ברישיון MIT וההרצה המתועדת דורשת GPU עם CUDA ו־8GB לפחות. Poly Haven מציע מודלים, טקסטורות ותאורת HDRI בחינם, ללא חשבון או מפתח API לנכסים דרך התוסף, ברישיון CC0. ראו גם את הכרטיסים ״מאגרי תלת־ממד״ ו״13 ריפואים לאנימציה ווידאו עם Claude Code״. הכלים לא הותקנו ולא הורצו.",
+    "watchUrl": "https://www.instagram.com/reel/Dg-_O-mCUu8/",
+    "sourceUrl": "https://www.instagram.com/reel/Dg-_O-mCUu8/",
+    "poster": "https://opengraph.githubassets.com/1/ahujasid/mcp-for-blender",
+    "durationSeconds": null,
+    "links": [
+      {
+        "label": "Blender MCP (mcp-for-blender)",
+        "url": "https://github.com/ahujasid/mcp-for-blender"
+      },
+      {
+        "label": "Hunyuan 3D 2.1",
+        "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1"
+      },
+      {
+        "label": "UniRig",
+        "url": "https://github.com/VAST-AI-Research/UniRig"
+      },
+      {
+        "label": "MapAnything",
+        "url": "https://github.com/facebookresearch/map-anything"
+      },
+      {
+        "label": "Poly Haven",
+        "url": "https://polyhaven.com/"
+      },
+      {
+        "label": "הריל באינסטגרם",
+        "url": "https://www.instagram.com/reel/Dg-_O-mCUu8/"
+      },
+      {
+        "label": "רישיון Hunyuan3D 2.1",
+        "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1/blob/main/LICENSE"
+      }
+    ]
+  },
+  {
     "id": "185",
     "title": "The AI Motion Design Starter Kit",
     "creator": "Joanna Stoffregen, AI Builder Space",
@@ -3135,45 +3178,6 @@
       {
         "label": "Awesome Opus Videos: דוגמאות ופרומפטים",
         "url": "https://github.com/yihui-dev/awesome-opus5-5-videos"
-      }
-    ]
-  },
-  {
-    "id": "189",
-    "title": "5 כלים לתלת־ממד עם Claude",
-    "creator": "מתוך ריל של tiarnan.ai",
-    "added": "2026-12-16",
-    "tools": "Blender MCP · Hunyuan 3D · UniRig · MapAnything · Poly Haven",
-    "category": "איך",
-    "description": "חמישה כלים שמחברים את Claude לתלת־ממד, מתוך ריל של tiarnan.ai. Blender MCP: הריפו mcp-for-blender של ahujasid (לשעבר blender-mcp) מחבר את Claude ל־Blender ובונה סצנות מטקסט, GPL v3, חינם; זוהה לפי הריל, שבו Poly Haven ו־Hunyuan 3D מופיעים כאינטגרציות מובנות שלו — קיים גם שרת MCP רשמי של Blender Lab. Poly Haven: נכסי CC0 חינם לגמרי, נטענים מתוך Blender MCP בלי מפתח API (יש לו כבר כרטיס ב״מאגרי תלת־ממד״). Hunyuan 3D 2.1 של Tencent: תמונה אחת הופכת למודל עם טקסטורות PBR; דורש כרטיס NVIDIA כבד או ענן, יש דמו חינם ב־Hugging Face, והרישיון אינו תקף באיחוד האירופי, בבריטניה ובדרום קוריאה — רלוונטי לשימוש מאירופה. UniRig של VAST (MIT): מוסיף שלד ומשקלי עור למודל כדי שיהיה מוכן לאנימציה; דורש NVIDIA 8GB+ ולכן לא ירוץ מקומית על Mac. MapAnything של Meta ו־CMU: משחזר גיאומטריית תלת־ממד מדויקת ממדים ממערך תמונות או וידאו, עם אפשרות להוסיף כיול מצלמה, זוויות צילום או מפת עומק; הקוד Apache 2.0, משקולות ברירת המחדל CC-BY-NC (לא מסחרי) ויש גרסת משקולות Apache 2.0. נבדק 16.12.2026: כל הקישורים נפתחים. לא הותקן ולא הורץ.",
-    "watchUrl": "https://www.instagram.com/reel/Dg-_O-mCUu8/",
-    "sourceUrl": "https://www.instagram.com/reel/Dg-_O-mCUu8/",
-    "poster": "https://opengraph.githubassets.com/1/ahujasid/mcp-for-blender",
-    "durationSeconds": null,
-    "links": [
-      {
-        "label": "Blender MCP (mcp-for-blender)",
-        "url": "https://github.com/ahujasid/mcp-for-blender"
-      },
-      {
-        "label": "Hunyuan 3D 2.1",
-        "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1"
-      },
-      {
-        "label": "UniRig",
-        "url": "https://github.com/VAST-AI-Research/UniRig"
-      },
-      {
-        "label": "MapAnything",
-        "url": "https://github.com/facebookresearch/map-anything"
-      },
-      {
-        "label": "Poly Haven",
-        "url": "https://polyhaven.com/"
-      },
-      {
-        "label": "הריל באינסטגרם",
-        "url": "https://www.instagram.com/reel/Dg-_O-mCUu8/"
       }
     ]
   }
