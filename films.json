@@ -3043,6 +3043,30 @@
     ]
   },
   {
+    "id": "191",
+    "title": "Human Body Atlas | Astra AI",
+    "creator": "Ivylately (@ivyugc0) · הדגמה של Astra AI",
+    "added": "2026-12-16",
+    "tools": "Astra AI · אטלס אנטומיה",
+    "category": "Adi",
+    "description": "אטלס אנטומיה אינטראקטיבי בתלת־ממד. בריל, גרירת מחוון מפרידה את חלקי הגוף בתצוגה פרושה ואפשר לבחור ולהגדיל שריר. אחר כך היוצרת עוברת לריאות וללב, מסובבת את הלב ולוחצת על תווית שמזהה את אבי העורקים. זה מודל שאפשר לחקור, לא הדגמה של יצירת מודל ב־AI. אפשר לחקור את המודל בלחיצה ישירה על החלק שמעניין אותך. הריל נבדק; האפליקציה המלאה לא נבדקה, ולא אומת אם נדרש חשבון או תשלום.",
+    "watchUrl": "https://www.instagram.com/reel/Dec88-WS8n_/",
+    "sourceUrl": "https://app.astra-ai.co/en-US/lab/human-body-3d",
+    "poster": "https://cdn.astra-ai.co/web/labs/og/v2/human-body-3d.jpg",
+    "durationSeconds": 26,
+    "durationSource": "https://www.instagram.com/reel/Dec88-WS8n_/",
+    "links": [
+      {
+        "label": "לפתיחת האטלס באתר Astra AI",
+        "url": "https://app.astra-ai.co/en-US/lab/human-body-3d"
+      },
+      {
+        "label": "הריל באינסטגרם",
+        "url": "https://www.instagram.com/reel/Dec88-WS8n_/"
+      }
+    ]
+  },
+  {
     "id": "185",
     "title": "The AI Motion Design Starter Kit",
     "creator": "Joanna Stoffregen, AI Builder Space",
