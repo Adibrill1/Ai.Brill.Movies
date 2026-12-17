@@ -3204,5 +3204,48 @@
         "url": "https://github.com/yihui-dev/awesome-opus5-5-videos"
       }
     ]
+  },
+  {
+    "id": "189",
+    "title": "חמישה כלים לעיצוב ממשקים עם סוכני קוד",
+    "creator": "Peleg Dror (@peleg__dror)",
+    "added": "2026-12-15",
+    "tools": null,
+    "category": "Adi",
+    "description": "רילס של Peleg Dror על כלי עיצוב לסוכני קוד כמו Claude Code. ברילס הוא מדבר על כ-20 כלים בסך הכול, אבל מציין בשמם רק את חמשת אלה; שאר הכלים לא פורטו ברילס או בכיתוב. Frontend Design (Anthropic): סקיל רשמי של Anthropic מתוך המאגר anthropics/skills, שמכוון את קלוד לעיצוב ממשק עם זהות משלו ולא מראה תבניתי: בחירות מודעות של פלטה, טיפוגרפיה ופריסה. UI UX Pro Max: סקיל בקוד פתוח (MIT) עם מאגר של סגנונות, פלטות צבע וצמדי פונטים, שמייצר מערכת עיצוב מלאה לפי תיאור הפרויקט; לכלי הזה כבר יש כרטיס במחברת (156, יחד עם Impeccable). Stitch Skills (Google): אוסף סקילים רשמי של Google Labs (Apache-2.0) שעובד מול שרת ה-MCP של Stitch, כלי העיצוב של Google; דורש מפתח API מ-stitch.withgoogle.com (חשבון Google). Astryx (Meta): מערכת עיצוב בקוד פתוח (MIT) שגדלה שמונה שנים בתוך Meta ושוחררה בבטא: מעל 200 רכיבי React 19+ מבוססי StyleX, עם CLI ו-MCP שסוכן יכול לעבוד מולם. הצגתה ברילס כמערכת העיצוב של Meta מאומתת בריפו הרשמי: לפי Meta היא המערכת הנפוצה ביותר בחברה ומשרתת שם מעל 13,000 אפליקציות. שים לב שהיא קשורה לסטאק React + StyleX ועדיין בבטא. Agent Browser (Vercel): כלי שורת פקודה של Vercel Labs (Apache-2.0, ב-Rust) שנותן לסוכן דפדפן: סנפשוט של הדף כעץ נגישות עם מזהה לכל אלמנט, ואז לחיצה או הקלדה לפי מזהה; מתקין עם npm או brew. נבדק 15.12.2026: כל הקישורים הרשמיים נפתחים. האתר stitch.withgoogle.com לא נטען לבדיקה אוטומטית (דף מבוסס JavaScript). לא הותקן ולא הורץ.",
+    "watchUrl": "https://www.instagram.com/peleg__dror/reel/Dg-Q-OdTnuI/",
+    "sourceUrl": "https://www.instagram.com/peleg__dror/reel/Dg-Q-OdTnuI/",
+    "poster": "https://opengraph.githubassets.com/1/meta/astryx",
+    "durationSeconds": null,
+    "links": [
+      {
+        "label": "הרילס של Peleg Dror",
+        "url": "https://www.instagram.com/peleg__dror/reel/Dg-Q-OdTnuI/"
+      },
+      {
+        "label": "Frontend Design (Anthropic)",
+        "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design"
+      },
+      {
+        "label": "UI UX Pro Max",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      },
+      {
+        "label": "Stitch Skills (Google)",
+        "url": "https://github.com/google-labs-code/stitch-skills"
+      },
+      {
+        "label": "Astryx (Meta)",
+        "url": "https://github.com/meta/astryx"
+      },
+      {
+        "label": "אתר Astryx",
+        "url": "https://astryx.atmeta.com/"
+      },
+      {
+        "label": "Agent Browser (Vercel)",
+        "url": "https://github.com/vercel-labs/agent-browser"
+      }
+    ]
   }
 ]
