@@ -3204,5 +3204,65 @@
         "url": "https://github.com/yihui-dev/awesome-opus5-5-videos"
       }
     ]
+  },
+  {
+    "added": "2026-12-22",
+    "tools": "שרתים · MCP",
+    "category": "Adi",
+    "durationSeconds": null,
+    "durationSource": null,
+    "id": "192",
+    "title": "Server Radar",
+    "creator": "מעקב עצמאי אחר שרתי Hetzner",
+    "description": "אתר חינמי ועצמאי למעקב אחר מחירים של שרתים פיזיים וזמינות שרתי ענן ב־Hetzner. אפשר לסנן לפי מעבד, זיכרון, אחסון ומיקום, לראות היסטוריית מחירים ולהגדיר התראות. לחיפוש לא צריך חשבון; להתראות כן. יש גם חיבור MCP שמאפשר לקלוד לחפש ישירות ב־Radar. את השרת שוכרים מ־Hetzner, לא מ־Radar.",
+    "watchUrl": "https://radar.iodev.org/",
+    "sourceUrl": "https://radar.iodev.org/about",
+    "poster": "https://radar.iodev.org/og.png",
+    "links": [
+      {
+        "label": "לאתר Server Radar",
+        "url": "https://radar.iodev.org/"
+      },
+      {
+        "label": "מידע על האתר העצמאי",
+        "url": "https://radar.iodev.org/about"
+      },
+      {
+        "label": "מכירת השרתים באתר Hetzner",
+        "url": "https://www.hetzner.com/sb/"
+      }
+    ]
+  },
+  {
+    "added": "2026-12-22",
+    "tools": "אחסון אתרים · שרתי ענן ושרתים פיזיים",
+    "category": "Adi",
+    "durationSeconds": null,
+    "durationSource": null,
+    "id": "193",
+    "title": "Hetzner (הצנר)",
+    "creator": "Hetzner Online",
+    "description": "חברת אחסון שמשכירה שרתי ענן ושרתים פיזיים שלמים. למשל, אפשר להריץ עליה אתר או אפליקציה בלי להשאיר את המק דולק. במכירת השרתים אפשר לשכור שרת פיזי מחודש. המחיר של שרת במכירה יורד עד שמישהו שוכר אותו. Radar עוזר לעקוב אחר המחירים והזמינות, אבל השכירות נעשית באתר הרשמי של Hetzner.",
+    "watchUrl": "https://www.hetzner.com/",
+    "sourceUrl": "https://www.hetzner.com/sb/",
+    "poster": "https://cdn.hetzner.com/assets/Uploads/ad_hetzner_server_auction__FillMaxWzQ4OCwyNzRd_ExtRewriteWyJ3ZWJwIiwid2VicCJd.webp",
+    "links": [
+      {
+        "label": "לאתר Hetzner",
+        "url": "https://www.hetzner.com/"
+      },
+      {
+        "label": "שרתי ענן",
+        "url": "https://www.hetzner.com/cloud/"
+      },
+      {
+        "label": "מכירת שרתים פיזיים",
+        "url": "https://www.hetzner.com/sb/"
+      },
+      {
+        "label": "השוואת מחירים וזמינות ב־Server Radar",
+        "url": "https://radar.iodev.org/"
+      }
+    ]
   }
 ]
