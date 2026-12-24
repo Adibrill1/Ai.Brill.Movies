@@ -159,15 +159,16 @@ function card(film) {
   const article = node('article', undefined, 'card');
   article.id = `film-${film.id}`;
   const preferences = FilmEditor.get(film.id);
-  const isLocalFile = film.watchUrl.startsWith('file:');
-  const photo = isLocalFile
-    ? localCopyPhoto(film)
+  const isLocalFile = film.watchUrl?.startsWith('file:');
+  const photo = !film.watchUrl ? node('div', undefined, 'film-photo')
+    : isLocalFile ? localCopyPhoto(film)
     : externalLink('לצפייה בסרט', film.watchUrl, 'film-photo', film.title);
   const media = node('div', undefined, 'film-media');
   const color = [...film.id].reduce((sum, char) => sum + char.charCodeAt(0), 0) % 5;
   const art = node('div', undefined, `paper-art art-${color}`);
   art.setAttribute('aria-hidden', 'true');
-  const artTitle = node('span', film.title, 'art-title');
+  const artLabel = film.watchUrl ? film.title : film.title.replace(/([a-z])-([a-z])/gi, '$1‑$2');
+  const artTitle = node('span', artLabel, 'art-title');
   artTitle.dir = 'auto';
   const artCaption = node('span', 'A STORY TO KEEP', 'art-caption');
   artCaption.dir = 'ltr';
@@ -203,14 +204,18 @@ function card(film) {
   edit.type = 'button';
   edit.setAttribute('aria-label', `עריכת הכרטיס — ${film.title}`);
   edit.addEventListener('click', () => FilmEditor.open(film));
-  details.append(duration, edit);
+  if (film.watchUrl) details.append(duration);
+  details.append(edit);
   const body = node('div', undefined, 'card-body');
   const top = node('div', undefined, 'topline');
   const category = preferences.category || film.category;
   const categoryClass = { 'קהילה': 'community', 'הדגמה רשמית': 'official', 'פסטיבל': 'festival', 'פחות אהבתי': 'disliked', 'חדש': 'new', 'סרטים': 'films', 'איך': 'how', 'מעבדת ויז׳ואל': 'lab', 'Adi': 'adi' }[category];
-  const source = externalLink('מקור ומידע', film.sourceUrl, 'source', film.title);
-  source.append(document.createTextNode('מקור ומידע '), arrowIcon());
-  top.append(node('span', category === 'הדגמה רשמית' ? categoryNames[category] : category, `badge category-${categoryClass}`), source);
+  top.append(node('span', category === 'הדגמה רשמית' ? categoryNames[category] : category, `badge category-${categoryClass}`));
+  if (film.sourceUrl) {
+    const source = externalLink('מקור ומידע', film.sourceUrl, 'source', film.title);
+    source.append(document.createTextNode('מקור ומידע '), arrowIcon());
+    top.append(source);
+  }
   const title = node('h2', film.title);
   title.dir = 'auto';
   const creator = node('p', film.creator, 'creator');
@@ -265,7 +270,9 @@ function card(film) {
     time.dateTime = filmDate.value; time.dir = 'ltr';
     dateLine.append(document.createTextNode(`${filmDate.label}: `), time);
   } else dateLine.textContent = 'תאריך יצירה או פרסום לא ידוע';
-  body.append(top, title, creator, dateLine, node('p', film.description, 'blurb'));
+  body.append(top, title, creator);
+  if (film.watchUrl) body.append(dateLine);
+  body.append(node('p', film.description, 'blurb'));
   if (Array.isArray(film.links) && film.links.length) {
     const links = node('ul', undefined, 'tool');
     links.setAttribute('aria-label', `קישורים - ${film.title}`);
@@ -279,7 +286,8 @@ function card(film) {
     }
     body.append(links);
   }
-  body.append(tool, moveField);
+  if (film.watchUrl || film.tools) body.append(tool);
+  body.append(moveField);
   const loved = isLoved(film);
   const heart = node('button', undefined, 'heart-toggle');
   heart.type = 'button';

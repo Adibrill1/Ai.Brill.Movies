@@ -5,15 +5,20 @@ root = pathlib.Path(__file__).parent
 films = json.loads((root / 'films.json').read_text())
 ids, urls = set(), set()
 for film in films:
-    for key in ('id', 'title', 'creator', 'added', 'category', 'description', 'watchUrl', 'sourceUrl'):
+    for key in ('id', 'title', 'creator', 'added', 'category', 'description'):
         assert isinstance(film[key], str) and film[key].strip(), (film.get('id'), key)
     assert film['id'] not in ids, 'Duplicate id'
-    assert film['watchUrl'] not in urls, 'Duplicate watch link'
-    ids.add(film['id']); urls.add(film['watchUrl'])
+    ids.add(film['id'])
+    links = (film['watchUrl'], film['sourceUrl'])
+    text_note = film['category'] == 'Adi' and links == (None, None)
+    if not text_note:
+        assert all(isinstance(url, str) and url.strip() for url in links), (film['id'], 'links')
+        assert film['watchUrl'] not in urls, 'Duplicate watch link'
+        urls.add(film['watchUrl'])
     datetime.date.fromisoformat(film['added'])
     assert film['category'] in ('סרטים', 'איך', 'הדגמה רשמית', 'חדש', 'מעבדת ויז׳ואל', 'Adi')
     assert film['tools'] is None or isinstance(film['tools'], str)
-    for key in ('watchUrl', 'sourceUrl'):
+    for key in (() if text_note else ('watchUrl', 'sourceUrl')):
         # the Adi chapter may link to this computer (file://); every other link must be https
         if key == 'watchUrl' and film['category'] == 'Adi' and film[key].startswith('file:///'):
             continue
