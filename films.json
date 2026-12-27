@@ -3283,7 +3283,7 @@
     "added": "2026-12-27",
     "tools": "אייפון · MCP · Claude",
     "category": "Adi",
-    "description": "מדריך של עדי שהופך אייפון ל-MCP: כותבים בצ'אט והטלפון מבצע. התקנה חד־פעמית — מצב מפתח, WebDriverAgent, קובץ צימוד עם pymobiledevice3, שרת מעבר ב-Cloudflare ובניית האפליקציה — ואז חיבור צ'אט בקוד תוך דקה. כולל עמוד אבטחה ופתרון תקלות. נוסה על iPhone 14 עם iOS 26.0 בלבד, ודורש Mac עם Xcode וחשבון מפתח בתשלום של אפל.",
+    "description": "מדריך של עדי שהופך אייפון ל-MCP: כותבים בצ'אט והטלפון מבצע. התקנה חד־פעמית (מצב מפתח, WebDriverAgent, קובץ צימוד עם pymobiledevice3, שרת מעבר ב-Cloudflare ובניית האפליקציה), ואז חיבור צ'אט בקוד תוך דקה. כולל עמוד אבטחה ופתרון תקלות. נוסה על iPhone 14 עם iOS 26.0 בלבד, ודורש Mac עם Xcode וחשבון מפתח בתשלום של אפל.",
     "watchUrl": "https://adibrill1.github.io/Ai.Brill.Movies/extras/iphone-mcp-guide.pdf",
     "sourceUrl": "https://adibrill1.github.io/Ai.Brill.Movies/extras/iphone-mcp-guide.pdf",
     "poster": "https://adibrill1.github.io/Ai.Brill.Movies/assets/1-195-iphone-mcp.png",
