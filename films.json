@@ -3289,5 +3289,29 @@
     "poster": "https://adibrill1.github.io/Ai.Brill.Movies/assets/1-195-iphone-mcp.png",
     "durationSeconds": null,
     "durationSource": null
+  },
+  {
+    "id": "196",
+    "title": "AR Quick Look: AR אמיתי מדף אינטרנט",
+    "creator": "Apple",
+    "added": "2026-12-28",
+    "tools": "מציאות רבודה · אייפון · USDZ",
+    "category": "Adi",
+    "description": "הדרך של אפל להראות מציאות רבודה אמיתית באייפון מתוך דף אינטרנט רגיל, בלי להתקין אפליקציה: הדף מקשר לקובץ תלת־ממד בפורמט USDZ, והוא נפתח בנגן ה־AR של אפל. שם מציבים את הדגם על שולחן או רצפה והוא מעוגן למשטח באמת, לא שכבה שצפה מעל המצלמה. ההגבלות: רק הדגם. אי אפשר לבנות ממשק או כפתורים משלך, ואי אפשר להריץ וידאו. מה שכן אפשר זה מה שהדגם עצמו מכיל: אנימציות מובנות, שמע, ולפי אפל גם באנר עם Apple Pay או פעולה מוגדרת. לספארי באייפון אין WebXR (נבדק 28.12.2026), ולכן בלי מנוע חיצוני זו הדרך היחידה לקבל הצבה אמיתית על משטח מהדפדפן. רלוונטי ל־BrillAR כדרך הדגמה באייפון. הגלריה עם הדגמים לדוגמה כבר במחברת (כרטיס 165).",
+    "watchUrl": "https://developer.apple.com/documentation/arkit/arkit_in_ios/previewing_a_model_with_ar_quick_look",
+    "sourceUrl": "https://developer.apple.com/quick-look-gallery/",
+    "poster": "https://developer.apple.com/news/images/og/arkit-og.png",
+    "durationSeconds": null,
+    "durationSource": null,
+    "links": [
+      {
+        "label": "לגלריית הדוגמאות של אפל",
+        "url": "https://developer.apple.com/quick-look-gallery/"
+      },
+      {
+        "label": "לתיעוד של אפל על הצגת דגם ב־AR Quick Look",
+        "url": "https://developer.apple.com/documentation/arkit/arkit_in_ios/previewing_a_model_with_ar_quick_look"
+      }
+    ]
   }
 ]
