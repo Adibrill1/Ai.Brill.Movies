@@ -3313,5 +3313,25 @@
         "url": "https://developer.apple.com/documentation/arkit/arkit_in_ios/previewing_a_model_with_ar_quick_look"
       }
     ]
+  },
+  {
+    "id": "197",
+    "title": "שיטה היברידית: בלנדר + H3 (אסף נורני)",
+    "creator": "אסף נורני",
+    "added": "2026-12-28",
+    "tools": "בלנדר · H3 · ליפסינק · UVR",
+    "category": "חדש",
+    "description": "בשלוש שורות:\n1. בונים סצנה בבלנדר, מריצים דרך מודל וידאו AI לתוצאה קולנועית. Wan, H3 וסידאנס עובדים.\n2. לקליפ מוזיקה: מפרקים את השיר לערוצים (UVR, חינם, במחשב), ליפסינק על השירה בלבד, מחזירים את המוזיקה בעריכה.\n3. H3 = Hailuo 3 במגניפיק. Max Turbo הכי משתלם (40 קרדיטים/שניה), ו-reference video שומר דמות קבועה בין שוטים.\n\nהקליפ ששלח אסף: ראש תלת־ממד מבלנדר (כחול, ואחר כך ירוק) מעל פנים אמיתיות, והשפתיים שלו זזות בסנכרון עם הפנים שמתחתיו. זו הדגמה של שלב הליפסינק בשיטה.",
+    "watchUrl": "https://adibrill1.github.io/Ai.Brill.Movies/assets/1-197-hybrid-h3.mp4",
+    "sourceUrl": "https://www.minimax.io/blog/minimax-h3",
+    "poster": "https://adibrill1.github.io/Ai.Brill.Movies/assets/2-197-hybrid-h3-poster.jpg",
+    "durationSeconds": 15,
+    "durationSource": "https://adibrill1.github.io/Ai.Brill.Movies/assets/1-197-hybrid-h3.mp4",
+    "links": [
+      {
+        "label": "לטבלת הקרדיטים הרשמית של מגניפיק",
+        "url": "https://www.magnific.com/ai/docs/ai-video-generator-credits"
+      }
+    ]
   }
 ]
