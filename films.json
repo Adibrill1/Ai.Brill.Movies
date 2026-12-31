@@ -3347,5 +3347,29 @@
    "poster": "https://progress-bar.co.il/images/cards/0bb.png",
    "durationSeconds": null,
    "durationSource": null
- }
+ },
+  {
+    "id": "199",
+    "title": "TinyASR: תמלול דיבור שרץ על המכשיר",
+    "creator": "dkaraush · Telegram",
+    "added": "2026-12-31",
+    "tools": "תמלול · דיבור לטקסט · WebAssembly · עברית",
+    "category": "איך",
+    "description": "תמלול דיבור לטקסט שרץ כולו על המכשיר: בלי שרת, וההקלטה לא נשלחת לשום מקום. כל מודל שוקל 30–38 מגה, והעברית 35 מגה. עובד ב-75 שפות, בטלפון, במחשב ובדפדפן (WebAssembly), עם פיסוק, אותיות גדולות, חותמת זמן לכל מילה, זיהוי דיבור אוטומטי (Silero VAD) וזיהוי שפה. רישיון Apache 2.0, חינם לשימוש גם באתרים ובאפליקציות. המודלים מתפרסמים תחת ארגון המודלים של טלגרם ב-HuggingFace (TelegramMessenger).\n\nבעברית: לפי הטבלה הרשמית, שגיאת מילים (WER) 20.3% ב-FLEURS ו-16.9% ב-Common Voice 17. בדיבור ברור זה עובד יפה; בדיבור מהיר או רועש הוא עוד מפספס מילים. בדפדפן מורידים את המודל פעם אחת (35 מגה), ומשם התמלול מקומי.\n\nבשביל סרטונים: הוא מחזיר זמן לכל מילה, ולכן אפשר לבנות ממנו כתוביות בעברית. הדמו בדפדפן מאפשר לדבר ולראות את המילים מופיעות בזמן אמת, וזה גם המקום לבדוק את הדיוק בעברית לפני שמסתמכים עליו.",
+    "watchUrl": "https://dkaraush.github.io/tinyasr/web/",
+    "sourceUrl": "https://github.com/dkaraush/tinyasr",
+    "poster": "https://adibrill1.github.io/Ai.Brill.Movies/assets/1-199-tinyasr.png",
+    "durationSeconds": null,
+    "durationSource": null,
+    "links": [
+      {
+        "label": "לעמוד המודלים ב-HuggingFace",
+        "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+      },
+      {
+        "label": "לטבלת הדיוק המלאה (benchmark)",
+        "url": "https://dkaraush.github.io/tinyasr/benchmark.html"
+      }
+    ]
+  }
 ]
